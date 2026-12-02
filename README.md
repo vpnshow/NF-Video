@@ -106,11 +106,13 @@
 
 ## ChatGPT Plus / Pro（优惠码: Eoht）
 
-以下分别列出共享会员、独立会员和代充。共享账号的商品说明不保证回答次数，也不支持使用 Codex；会员功能与 API 额度应分开购买和核对。
+下表列出银河录像局的共享会员、独立会员和代充商品。会员功能与 API 额度分别核对。
 
 <a id="galaxy-video-chatgpt-shared-plan"></a>
 
 ### ChatGPT Plus 共享会员
+
+“Plus 4 人共享”是银河录像局的商品名称。商家说明该商品不保证回答次数，也不支持 Codex。OpenAI 的个人账号仅供创建者本人使用，本人可以在多台设备登录。团队多人使用 ChatGPT Business 时，管理员为每名成员分配席位，成员通过自己的账号进入工作区。[OpenAI 账号共享政策](https://help.openai.com/en/articles/10471989-openai-account-sharing-policy) · [ChatGPT Business 席位说明](https://help.openai.com/en/articles/8792828-what-is-chatgpt-business)
 
 | 规格 | 时长 | 价格 | 购买链接 |
 |:---|:---|:---|:---|
