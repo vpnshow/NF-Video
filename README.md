@@ -12,7 +12,7 @@
 
 银河录像局提供流媒体会员、AI 订阅与 API 服务、软件授权、海外账号以及客厅硬件。下文按具体规格列出价格和使用周期，区分共享、独享、代充、镜像与额度兑换。
 
-价格核对日期为 **2026 年 9 月 29 日**。下表售价均为人民币，API 兑换额度另标单位；价格未预先扣除优惠码 **Eoht**，是否适用及实付金额以结算页为准。
+价格于 **2026 年 9 月 29 日**核对。下表为用码前的人民币售价，API 兑换额度另标单位。结算时输入 **Eoht** 查看是否有折扣。
 
 需要比较其他渠道时，可查看 [Netflix 与流媒体账号合租指南](https://eoht.net/serve/sharing/account-sharing-guide)。
 
@@ -70,7 +70,7 @@
 | 高级 4K 共享年付 | 12 个月 | ￥189 | [立即购买](https://eoht.net/serve/sharing/nf-video) |
 | 独享年付 | 12 个月 | ￥1200 | [立即购买](https://eoht.net/serve/sharing/nf-video) |
 
-商品页标注仅支持台湾地区 IP，购买前请确认网络可用。
+商品页标注仅支持台湾地区 IP。
 
 <a id="galaxy-video-prime-video"></a>
 
@@ -91,7 +91,7 @@
 | 个人半年 | 6 个月 | ￥299 | [立即购买](https://eoht.net/serve/sharing/nf-video) |
 | 个人一年 | 12 个月 | ￥450 | [立即购买](https://eoht.net/serve/sharing/nf-video) |
 
-所选规格要求使用对应地区 IP，并需提供账号资料办理；请按购买页说明核对地区与交付条件。
+所选规格要求使用对应地区 IP，并需提供账号资料办理。
 
 <a id="galaxy-video-crunchyroll"></a>
 
